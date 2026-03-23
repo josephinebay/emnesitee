@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MadforMønter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="mobile-menu" class="menu-overlay">
+      <a href="#" class="close-btn" onclick="toggleMenu()">&times;</a>
+      <div class="menu-content">
+        <a href="index.html">Forside</a>
+
+        <a href="madplaner.html">Madplaner</a>
+        <a href="om-os.html">Om MadforMønter</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="logo-container">
+        <div class="logo-circle">M</div>
+        <h1 class="logo-text">MADFORMØNTER</h1>
+      </div>
+      <div class="burger-menu" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+    </header>
+
+    <div class="search-container">
+      <input type="text" class="search-input" placeholder="Søg i opskrifter..." />
+    </div>
+
+    <main class="recipe-grid">
+      <a href="opskrift.html?id=bowl" class="card-link">
+        <article class="recipe-card">
+          <div class="image-box">
+            <img src="bowl.jpg" alt="Sund Bowl" />
+          </div>
+          <div class="card-info">
+            <h3>Sund Bowl</h3>
+            <span class="price">20 kr. pr. person</span>
+          </div>
+        </article>
+      </a>
+
+      <a href="opskrift.html?id=pizza" class="card-link">
+        <article class="recipe-card">
+          <div class="image-box">
+            <img src="pizza.jpg" alt="Kartoffelpizza" />
+          </div>
+          <div class="card-info">
+            <h3>Kartoffelpizza</h3>
+            <span class="price">15 kr. pr. person</span>
+          </div>
+        </article>
+      </a>
+
+      <a href="opskrift.html?id=pesto" class="card-link">
+        <article class="recipe-card">
+          <div class="image-box">
+            <img src="pasta.jpg" alt="Pasta m. Pesto" />
+          </div>
+          <div class="card-info">
+            <h3>Pasta m. Pesto</h3>
+            <span class="price">12 kr. pr. person</span>
+          </div>
+        </article>
+      </a>
+
+      <a href="opskrift.html?id=dahl" class="card-link">
+        <article class="recipe-card">
+          <div class="image-box">
+            <img src="dahl.jpg" alt="Indisk Dahl" />
+          </div>
+          <div class="card-info">
+            <h3>Indisk Dahl m. ris</h3>
+            <span class="price">10 kr. pr. person</span>
+          </div>
+        </article>
+      </a>
+
+      <a href="opskrift.html?id=friedrice" class="card-link">
+        <article class="recipe-card">
+          <div class="image-box">
+            <img src="fried-rice.jpg" alt="Fried Rice" />
+          </div>
+          <div class="card-info">
+            <h3>Budget Fried Rice</h3>
+            <span class="price">14 kr. pr. person</span>
+          </div>
+        </article>
+      </a>
+
+      <a href="opskrift.html?id=suppe" class="card-link">
+        <article class="recipe-card">
+          <div class="image-box">
+            <img src="tomatsuppe.jpg" alt="Tomatsuppe" />
+          </div>
+          <div class="card-info">
+            <h3>Cremet Tomatsuppe</h3>
+            <span class="price">11 kr. pr. person</span>
+          </div>
+        </article>
+      </a>
+
+      <a href="opskrift.html?id=burger" class="card-link">
+        <article class="recipe-card">
+          <div class="image-box">
+            <img src="halloumi.jpg" alt="Halloumi Burger" />
+          </div>
+          <div class="card-info">
+            <h3>Halloumi Burger</h3>
+            <span class="price">19 kr. pr. person</span>
+          </div>
+        </article>
+      </a>
+
+      <a href="opskrift.html?id=aertepasta" class="card-link">
+        <article class="recipe-card">
+          <div class="image-box">
+            <img src="ærtepasta.png" alt="Citron Ærte Pasta" />
+          </div>
+          <div class="card-info">
+            <h3>Ærtepasta med citron</h3>
+            <span class="price">13 kr. pr. person</span>
+          </div>
+        </article>
+      </a>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

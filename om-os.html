@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Om MadforMønter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="mobile-menu" class="menu-overlay">
+      <a href="#" class="close-btn" onclick="toggleMenu()">&times;</a>
+      <div class="menu-content">
+        <a href="index.html">Forside</a>
+
+        <a href="madplaner.html">Madplaner</a>
+        <a href="om-os.html">Om MadforMønter</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="logo-container">
+        <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 10px">
+          <div class="logo-circle">M</div>
+          <h1 class="logo-text">MADFORMØNTER</h1>
+        </a>
+      </div>
+      <div class="burger-menu" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+    </header>
+
+    <main class="about-section">
+      <h2 class="page-title"></h2>
+
+      <div class="about-card">
+        <h3 style="color: var(--groen); margin-top: 0">Om madformønter</h3>
+        <p>Min interesse for mad startede for alvor i 6. klasse. Da vi fik madkundskab i skolen, åbnede der sig en helt ny verden for mig, og jeg begyndte hurtigt at overtage køkkenet derhjemme for at lave mad til min familie.</p>
+
+        <p>Lige siden har jeg haft en sport i at få mest muligt ud af pengene. Jeg har altid brugt tid på at bladre tilbudsaviserne igennem for at finde de bedste kup, så jeg kunne lave lækker mad uden at bruge en formue.</p>
+
+        <p>
+          <strong>MadforMønter</strong> er resultatet af alt det, jeg har lært. Her deler jeg mine bedste tips og billige livretter med dig, så du også kan spise fantastisk, selvom budgettet er småt. Det handler ikke om at spare på smagen, kun på
+          mønterne!
+        </p>
+      </div>
+
+      <h3 class="sub-title">De 3 Principper</h3>
+      <div class="principles-grid">
+        <div class="principle">
+          <div class="p-icon">💰</div>
+          <h4>Maks. 30 kr.</h4>
+          <p>Ingen af portionerne koster over 30 kr. at lave.</p>
+        </div>
+        <div class="principle">
+          <div class="p-icon">🛒</div>
+          <h4>Smarte indkøb</h4>
+          <p>Opskrifterne indeholder billige basisvarer, der kan købes i alle discountbutikker.</p>
+        </div>
+        <div class="principle">
+          <div class="p-icon">⏱️</div>
+          <h4>Hurtig mad</h4>
+          <p>Det skal være nemt at lave, selv på en travl hverdag.</p>
+        </div>
+      </div>
+
+      <a href="index.html" class="back-link">← Se alle vores opskrifter</a>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

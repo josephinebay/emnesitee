@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Opskrift - MadforMønter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="mobile-menu" class="menu-overlay">
+      <a href="#" class="close-btn" onclick="toggleMenu()">&times;</a>
+      <div class="menu-content">
+        <a href="index.html">Forside</a>
+        <a href="favoritter.html">Mine Favoritter</a>
+        <a href="madplaner.html">Madplaner</a>
+        <a href="om-os.html">Om MadforMønter</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="logo-container">
+        <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 10px">
+          <div class="logo-circle">M</div>
+          <h1 class="logo-text">MADFORMØNTER</h1>
+        </a>
+      </div>
+      <div class="burger-menu" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+    </header>
+
+    <main class="recipe-detail-container">
+      <div class="recipe-header-card">
+        <div id="recipe-image" class="recipe-hero-image">
+          <div class="heart-icon">❤️</div>
+        </div>
+        <div class="recipe-header-info">
+          <span id="recipe-price" class="price-tag"></span>
+          <h2 id="recipe-title">Indlæser...</h2>
+          <div class="quick-stats">
+            <span id="recipe-time"></span>
+            <span id="recipe-tag"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="recipe-content-grid">
+        <section class="ingredients-box">
+          <h3>Ingredienser</h3>
+
+          <div class="servings-picker" style="margin-bottom: 20px; display: flex; align-items: center; gap: 10px">
+            <label for="servings" style="font-weight: 600">Antal personer:</label>
+            <input type="number" id="servings" value="1" min="1" max="10" oninput="updateIngredients()" style="width: 55px; padding: 8px; border-radius: 10px; border: 1px solid #ddd; text-align: center; font-size: 1rem" />
+          </div>
+
+          <ul id="ingredient-list" class="check-list"></ul>
+        </section>
+
+        <section class="method-box">
+          <h3>Sådan gør du</h3>
+          <div id="method-steps"></div>
+        </section>
+      </div>
+
+      <section id="health-info" class="health-box"></section>
+
+      <a href="index.html" class="back-link">← Tilbage til alle opskrifter</a>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+      // Sørger for at loadRecipe kører når siden er klar
+      window.onload = function () {
+        if (typeof loadRecipe === "function") {
+          loadRecipe();
+        }
+      };
+    </script>
+  </body>
+</html>

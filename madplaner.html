@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ugens Madplan - MadforMønter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="mobile-menu" class="menu-overlay">
+      <a href="#" class="close-btn" onclick="toggleMenu()">&times;</a>
+      <div class="menu-content">
+        <a href="index.html">Forside</a>
+
+        <a href="madplaner.html">Madplaner</a>
+        <a href="om-os.html">Om MadforMønter</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="logo-container">
+        <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 10px">
+          <div class="logo-circle">M</div>
+          <h1 class="logo-text">MADFORMØNTER</h1>
+        </a>
+      </div>
+      <div class="burger-menu" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+
+    <main class="madplan-wrapper">
+      <div class="plan-hero">
+        <div class="hero-text">
+          <span class="badge">Uge 11: Budget-Expert</span>
+          <h2>Hele ugen for 115 kr.</h2>
+          <p>Vi bruger alle råvarer op, så intet ender i skraldespanden.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box"><strong>115,-</strong><span>Pr. person</span></div>
+          <div class="stat-box"><strong>Hele ugen</strong><span>7 dage</span></div>
+        </div>
+      </div>
+
+      <section class="timeline">
+        <div class="timeline-item">
+          <div class="time-marker">Man-Tir</div>
+          <div class="time-content">
+            <div class="content-header">
+              <h4>Indisk Dahl m. ris</h4>
+              <span class="save-tip">Double up!</span>
+            </div>
+            <p>Lav en stor portion. Det sparer tid tirsdag og strøm på komfuret.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="time-marker">Ons</div>
+          <div class="time-content">
+            <h4>Citron-pasta m. ærter</h4>
+            <p>Hurtig og frisk hverdagsmad på under 15 minutter.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="time-marker">Tor</div>
+          <div class="time-content">
+            <h4>Sund Bowl</h4>
+            <p>Brug risresterne fra mandag og de sidste frosne ærter.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="time-marker">Fre</div>
+          <div class="time-content">
+            <h4>Halloumi Burger</h4>
+            <p>Fredags-luksus! Lav ekstra kartoffelbåde til i morgen.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="time-marker">Lør</div>
+          <div class="time-content">
+            <h4>Hjemmelavet Kartoffelpizza</h4>
+            <p>Brug de overskydende kartofler fra ugen som topping på en sprød bund.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item highlight-day" style="border: 2px dashed var(--groen); border-radius: 15px">
+          <div class="time-marker" style="background: var(--groen); color: white">Søn</div>
+          <div class="time-content">
+            <h4>Tøm Køleskabet (Restemad)</h4>
+            <p>Brug alle de små rester fra ugen. Lav evt. en omelet eller en "tøm-skuffen" gryderet.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="shopping-dashboard">
+        <div class="shop-list">
+          <h3>Indkøbsliste</h3>
+          <ul>
+            <li><input type="checkbox" /> <span>1 pose Røde linser</span></li>
+            <li><input type="checkbox" /> <span>1 kg Kartofler</span></li>
+            <li><input type="checkbox" /> <span>1 pose Frosne ærter</span></li>
+            <li><input type="checkbox" /> <span>1 pakke Halloumi</span></li>
+            <li><input type="checkbox" /> <span>2 dåser Hakkede tomater</span></li>
+            <li><input type="checkbox" /> <span>Gær & Mozzarella (Pizza)</span></li>
+          </ul>
+        </div>
+        <div class="pantry-check">
+          <h3>Tjek dit lager</h3>
+          <div class="pantry-grid">
+            <span>Ris</span>
+            <span>Mel</span>
+            <span>Olie</span>
+            <span>Krydderier</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
